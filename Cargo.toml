@@ -1,0 +1,16 @@
+[package]
+name = "slay"
+version = "0.1.0"
+edition = "2024"
+authors = ["Adrian Just"]
+description = "Tiny Rust utility for TCP/UDP port-to-PID lookup and process termination"
+license = "MIT"
+repository = "https://github.com/iadyo/slay"
+readme = "README.md"
+keywords = ["cli", "network", "linux", "tcp", "udp"]
+categories = ["command-line-utilities", "os::linux-apis"]
+
+[dependencies]
+clap = { version = "4.6.0", features = ["derive"] }
+procfs = "0.18.0"
+owo-colors = "4.1.0"
